@@ -1,5 +1,7 @@
 # Samsung Spatial Signage SMHX-P × Office 1 — B2B landing page (concept)
 
+Read about this project on my portfolio: [Spatial Signage Marketing Page](https://samkobuilds.com/projects/spatial-signage-marketing-page-concept)
+
 A one-page, interactive marketing page in Bulgarian. It presents the Samsung Spatial Signage SMHX-P (LH85SMHPBGCXEN) to Office 1 business clients.
 
 - Plain static HTML/CSS/JS (`index.html`) with no build step. Images are in `assets/`.
